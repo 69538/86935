@@ -5,7 +5,7 @@
     "banner_id": "fd76a049145acf1e",
     "interstitial_id": "347fe021c425a44a",
     "interstitial_id_2": "347fe021c425a44a",
-    "ad_interval_minutes": 1,
+    "ad_interval_minutes": 10,
     "zero_star_ad_count": 3,
     "zero_star_reward_stars": 0.4,
     "onesignal_app_id": "fd003ea8-2121-45cd-afbc-ff0de9dfc1f3"
